@@ -47,7 +47,7 @@ Pastikan sudah terinstal salah satu dari:
 **1. Clone repository**
 
 ```bash
-git clone https://github.com/CANDRA2006/uts-pemrograman-web-2-60324042
+git clone https://github.com/zidni-20/uts_perpustakaan_60324014
 ```
 Atau download ZIP lalu ekstrak.
 
@@ -89,7 +89,7 @@ define('DB_NAME',     'uts_perpustakaan_60324014');
 
 Buka browser dan akses:
 ```
-http://localhost/uts-pemrograman-web-2-60324042/index.php
+http://localhost/uts_perpustakaan_60324014/index.php
 ```
 
 ---
@@ -117,5 +117,5 @@ uts-perpustakaan/
 ## Link Repository GitHub
 
 ```
-https://github.com/CANDRA2006/uts-pemrograman-web-2-60324042
+https://github.com/zidni-20/uts_perpustakaan_60324014
 ```
